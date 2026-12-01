@@ -1,0 +1,9 @@
+dataset/
+eeg_cache_v1/
+.venv/
+.vscode/
+*.pt
+*.npy
+*.npz
+__pycache__/
+.ipynb_checkpoints/
