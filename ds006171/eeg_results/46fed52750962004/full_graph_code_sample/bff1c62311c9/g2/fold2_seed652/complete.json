@@ -1,0 +1,1 @@
+{"run": "bff1c62311c9", "model": "g2", "fold": 2, "seed": 652, "best_epoch": 5, "best_val_auroc": 0.7404681438628271, "execution_microbatch": 8, "execution_version": "fast05_v1"}

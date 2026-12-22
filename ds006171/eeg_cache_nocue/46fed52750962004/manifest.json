@@ -1,0 +1,642 @@
+{
+  "id": "46fed52750962004",
+  "subjects": [
+    "sub-01",
+    "sub-02",
+    "sub-03",
+    "sub-04",
+    "sub-05",
+    "sub-06",
+    "sub-07",
+    "sub-08",
+    "sub-09",
+    "sub-10",
+    "sub-11",
+    "sub-12",
+    "sub-13",
+    "sub-14",
+    "sub-15",
+    "sub-16",
+    "sub-17",
+    "sub-18",
+    "sub-19",
+    "sub-20",
+    "sub-21",
+    "sub-22",
+    "sub-23",
+    "sub-24",
+    "sub-26",
+    "sub-27",
+    "sub-28",
+    "sub-30",
+    "sub-31",
+    "sub-32",
+    "sub-34",
+    "sub-36"
+  ],
+  "channels": [
+    "Cz",
+    "CCPz",
+    "CPz",
+    "CPPz",
+    "P1",
+    "CPP3h",
+    "CPP3",
+    "PPO3",
+    "PPO5",
+    "PO7",
+    "PO9h",
+    "PO9",
+    "I1",
+    "OI1",
+    "O1",
+    "POO5",
+    "PO3h",
+    "PPO1",
+    "Pz",
+    "PPOz",
+    "POz",
+    "POOz",
+    "Oz",
+    "OIz",
+    "Iz",
+    "I2",
+    "OI2",
+    "O2",
+    "POO6",
+    "PO4h",
+    "PPO2",
+    "P2",
+    "C2h",
+    "CCP2h",
+    "CPP4h",
+    "CPP4",
+    "PPO4",
+    "PPO6",
+    "PO8",
+    "PO10h",
+    "PO10",
+    "P10",
+    "P8",
+    "P6",
+    "CPP6h",
+    "TP8",
+    "TP8h",
+    "CP6",
+    "CP6h",
+    "CCP4",
+    "CCP2",
+    "C2",
+    "C4h",
+    "C4",
+    "C6h",
+    "C6",
+    "T8h",
+    "T8",
+    "FT8",
+    "FT8h",
+    "FC6",
+    "FC6h",
+    "FC4",
+    "FC4h",
+    "FCC2h",
+    "FCC2",
+    "FFC4h",
+    "FFC4",
+    "FFC6h",
+    "F6",
+    "F8",
+    "AF8",
+    "AFF6",
+    "AFF6h",
+    "FFC2",
+    "F2",
+    "AFF2",
+    "AFF4h",
+    "AF4",
+    "Fp2",
+    "Fpz",
+    "AFpz",
+    "AFz",
+    "AFFz",
+    "Fz",
+    "FFCz",
+    "FCz",
+    "FFC1",
+    "F1",
+    "AFF1",
+    "AFF3h",
+    "AF3",
+    "Fp1",
+    "AF7",
+    "AFF5",
+    "AFF5h",
+    "FCC1h",
+    "FCC1",
+    "FFC3h",
+    "FFC3",
+    "FFC5h",
+    "F5",
+    "F7",
+    "FT7",
+    "FT7h",
+    "FC5",
+    "FC5h",
+    "FC3",
+    "FC3h",
+    "C1",
+    "C1h",
+    "CCP1h",
+    "CCP1",
+    "C3h",
+    "C3",
+    "C5h",
+    "C5",
+    "T7h",
+    "T7",
+    "TP7",
+    "TP7h",
+    "CP5",
+    "CP5h",
+    "CCP3",
+    "CPP5h",
+    "P5",
+    "P7",
+    "P9"
+  ],
+  "folds": [
+    {
+      "train": [
+        "sub-01",
+        "sub-02",
+        "sub-03",
+        "sub-06",
+        "sub-07",
+        "sub-08",
+        "sub-09",
+        "sub-10",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-27",
+        "sub-28",
+        "sub-31",
+        "sub-34"
+      ],
+      "val": [
+        "sub-04",
+        "sub-18",
+        "sub-30",
+        "sub-36"
+      ],
+      "test": [
+        "sub-05",
+        "sub-11",
+        "sub-12",
+        "sub-19",
+        "sub-26",
+        "sub-32"
+      ]
+    },
+    {
+      "train": [
+        "sub-03",
+        "sub-05",
+        "sub-07",
+        "sub-08",
+        "sub-09",
+        "sub-11",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-18",
+        "sub-19",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-30",
+        "sub-32",
+        "sub-34"
+      ],
+      "val": [
+        "sub-10",
+        "sub-12",
+        "sub-20",
+        "sub-31"
+      ],
+      "test": [
+        "sub-01",
+        "sub-02",
+        "sub-04",
+        "sub-06",
+        "sub-13",
+        "sub-17",
+        "sub-36"
+      ]
+    },
+    {
+      "train": [
+        "sub-02",
+        "sub-03",
+        "sub-04",
+        "sub-05",
+        "sub-06",
+        "sub-07",
+        "sub-09",
+        "sub-10",
+        "sub-11",
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-22",
+        "sub-30",
+        "sub-32",
+        "sub-34",
+        "sub-36"
+      ],
+      "val": [
+        "sub-01",
+        "sub-21",
+        "sub-23",
+        "sub-26"
+      ],
+      "test": [
+        "sub-08",
+        "sub-15",
+        "sub-24",
+        "sub-27",
+        "sub-28",
+        "sub-31"
+      ]
+    },
+    {
+      "train": [
+        "sub-01",
+        "sub-02",
+        "sub-04",
+        "sub-05",
+        "sub-06",
+        "sub-08",
+        "sub-09",
+        "sub-10",
+        "sub-11",
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-23",
+        "sub-24",
+        "sub-27",
+        "sub-28",
+        "sub-31",
+        "sub-32"
+      ],
+      "val": [
+        "sub-21",
+        "sub-26",
+        "sub-34",
+        "sub-36"
+      ],
+      "test": [
+        "sub-03",
+        "sub-07",
+        "sub-16",
+        "sub-20",
+        "sub-22",
+        "sub-30"
+      ]
+    },
+    {
+      "train": [
+        "sub-01",
+        "sub-02",
+        "sub-04",
+        "sub-05",
+        "sub-06",
+        "sub-07",
+        "sub-08",
+        "sub-11",
+        "sub-12",
+        "sub-13",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-19",
+        "sub-20",
+        "sub-22",
+        "sub-24",
+        "sub-26",
+        "sub-30",
+        "sub-31",
+        "sub-36"
+      ],
+      "val": [
+        "sub-03",
+        "sub-27",
+        "sub-28",
+        "sub-32"
+      ],
+      "test": [
+        "sub-09",
+        "sub-10",
+        "sub-14",
+        "sub-18",
+        "sub-21",
+        "sub-23",
+        "sub-34"
+      ]
+    }
+  ],
+  "config": {
+    "version": 1,
+    "fs": 256,
+    "time_samples": [
+      -51,
+      179
+    ],
+    "window": 38,
+    "step": 6,
+    "passband": [
+      0.5,
+      40
+    ],
+    "power_bands": [
+      [
+        4,
+        8
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        13,
+        30
+      ],
+      [
+        30,
+        45
+      ]
+    ],
+    "padding_s": 5,
+    "filter_order": 4,
+    "reject_uv": 150,
+    "min_class": 40,
+    "max_rejected": 0.3,
+    "seed": 651,
+    "python": "3.12.3",
+    "mne": "1.13.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "sklearn": "1.9.1"
+  },
+  "audit": "/home/adnan/Documents/DLSTG/proj/ds006171/audits/nocue_20261202T042955_771266Z",
+  "audit_sha256": {
+    "trials.csv": "bdc6008e3753229b189dfb04808cc0382aa10b70fb2d3efea93c2cd15cfd378a",
+    "events.csv": "a87dc0296556cac76ec6908afd324dddc00c0aa733f05d0d18f33d350a59e2e7",
+    "timing_decision.json": "70b1edd943faa6b81a57ab26378a4321c296e39ada1c331134cf7762f7f0fb37",
+    "participants.csv": "eb61281de9d96ab2f67d262cd887f2cc543b7e9c1c6328e2d6fe0cd108832f1f"
+  },
+  "input_signatures": {
+    "sub-01": [
+      444174592,
+      1745503043000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-02": [
+      1398001920,
+      1745503099000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-03": [
+      570691840,
+      1745503145000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-04": [
+      941773056,
+      1745503201000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-05": [
+      961827072,
+      1745503279000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-06": [
+      493719808,
+      1745503343000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-07": [
+      587059456,
+      1745503398000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-08": [
+      574673152,
+      1745503496000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-09": [
+      633950464,
+      1745503639000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-10": [
+      514068736,
+      1745503687000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-11": [
+      503009536,
+      1745503762000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-12": [
+      466735360,
+      1745503804000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-13": [
+      571134208,
+      1745503847000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-14": [
+      487526656,
+      1745503899000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-15": [
+      558747904,
+      1745503951000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-16": [
+      464081152,
+      1745503992000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-17": [
+      508317952,
+      1745504032000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-18": [
+      513184000,
+      1745504074000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-19": [
+      489738496,
+      1745504116000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-20": [
+      471601408,
+      1745504159000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-21": [
+      473370880,
+      1745504197000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-22": [
+      477352192,
+      1745504239000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-23": [
+      526455040,
+      1745504280000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-24": [
+      471159040,
+      1745504331000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-25": [
+      480006400,
+      1745504372000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-26": [
+      502567168,
+      1745504413000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-27": [
+      512741632,
+      1745504456000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-28": [
+      446386432,
+      1745504497000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-29": [
+      454791424,
+      1745504537000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-30": [
+      451252480,
+      1745504577000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-31": [
+      537514240,
+      1745504618000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-32": [
+      634835200,
+      1745504669000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-33": [
+      570249472,
+      1745504717000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-34": [
+      505221376,
+      1745504760000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ],
+    "sub-36": [
+      1142231296,
+      1745504873000000000,
+      "791e1813dde462401c8cd76bd6460dc02c848fef960dc02e0c38006434f9a8ff",
+      "511a61416f729d79f9f2ea45a0d380ecebcd2a3448826ce8c7d34b61f66be656"
+    ]
+  },
+  "primary_anchor": "code_sample",
+  "paired_anchor": "paired_128_sample",
+  "physical_onset_confirmed": false,
+  "feature_order": [
+    "voltage",
+    "theta",
+    "alpha",
+    "beta",
+    "gamma"
+  ]
+}

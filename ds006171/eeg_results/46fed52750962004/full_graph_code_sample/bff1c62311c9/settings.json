@@ -1,0 +1,242 @@
+{
+  "cache_id": "46fed52750962004",
+  "anchor": "code_sample",
+  "models": [
+    "nograph",
+    "g1",
+    "g2",
+    "g3",
+    "g4",
+    "eegnet"
+  ],
+  "seeds": [
+    651,
+    652
+  ],
+  "batch": 8,
+  "epochs": 60,
+  "patience": 10,
+  "lr": 0.0003,
+  "weight_decay": 0.01,
+  "normalization": "train subject trials and windows",
+  "criterion": "train class-weighted BCE",
+  "graph_k": 8,
+  "protocol_version": 1,
+  "torch_version": "2.9.1+cu128",
+  "device_type": "cuda",
+  "folds": [
+    {
+      "train": [
+        "sub-01",
+        "sub-02",
+        "sub-03",
+        "sub-06",
+        "sub-07",
+        "sub-08",
+        "sub-09",
+        "sub-10",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-27",
+        "sub-28",
+        "sub-31",
+        "sub-34"
+      ],
+      "val": [
+        "sub-04",
+        "sub-18",
+        "sub-30",
+        "sub-36"
+      ],
+      "test": [
+        "sub-05",
+        "sub-11",
+        "sub-12",
+        "sub-19",
+        "sub-26",
+        "sub-32"
+      ]
+    },
+    {
+      "train": [
+        "sub-03",
+        "sub-05",
+        "sub-07",
+        "sub-08",
+        "sub-09",
+        "sub-11",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-18",
+        "sub-19",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-30",
+        "sub-32",
+        "sub-34"
+      ],
+      "val": [
+        "sub-10",
+        "sub-12",
+        "sub-20",
+        "sub-31"
+      ],
+      "test": [
+        "sub-01",
+        "sub-02",
+        "sub-04",
+        "sub-06",
+        "sub-13",
+        "sub-17",
+        "sub-36"
+      ]
+    },
+    {
+      "train": [
+        "sub-02",
+        "sub-03",
+        "sub-04",
+        "sub-05",
+        "sub-06",
+        "sub-07",
+        "sub-09",
+        "sub-10",
+        "sub-11",
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-22",
+        "sub-30",
+        "sub-32",
+        "sub-34",
+        "sub-36"
+      ],
+      "val": [
+        "sub-01",
+        "sub-21",
+        "sub-23",
+        "sub-26"
+      ],
+      "test": [
+        "sub-08",
+        "sub-15",
+        "sub-24",
+        "sub-27",
+        "sub-28",
+        "sub-31"
+      ]
+    },
+    {
+      "train": [
+        "sub-01",
+        "sub-02",
+        "sub-04",
+        "sub-05",
+        "sub-06",
+        "sub-08",
+        "sub-09",
+        "sub-10",
+        "sub-11",
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-23",
+        "sub-24",
+        "sub-27",
+        "sub-28",
+        "sub-31",
+        "sub-32"
+      ],
+      "val": [
+        "sub-21",
+        "sub-26",
+        "sub-34",
+        "sub-36"
+      ],
+      "test": [
+        "sub-03",
+        "sub-07",
+        "sub-16",
+        "sub-20",
+        "sub-22",
+        "sub-30"
+      ]
+    },
+    {
+      "train": [
+        "sub-01",
+        "sub-02",
+        "sub-04",
+        "sub-05",
+        "sub-06",
+        "sub-07",
+        "sub-08",
+        "sub-11",
+        "sub-12",
+        "sub-13",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-19",
+        "sub-20",
+        "sub-22",
+        "sub-24",
+        "sub-26",
+        "sub-30",
+        "sub-31",
+        "sub-36"
+      ],
+      "val": [
+        "sub-03",
+        "sub-27",
+        "sub-28",
+        "sub-32"
+      ],
+      "test": [
+        "sub-09",
+        "sub-10",
+        "sub-14",
+        "sub-18",
+        "sub-21",
+        "sub-23",
+        "sub-34"
+      ]
+    }
+  ],
+  "feature_order": [
+    "voltage",
+    "theta",
+    "alpha",
+    "beta",
+    "gamma"
+  ],
+  "analysis": "full_graph_v1",
+  "base03_key": "2b7cd4fe678e",
+  "edge_fraction": 0.15,
+  "connectivity": "trialwise imaginary cross-spectrum; induced; pooled training observations",
+  "static_graph": "average dense dynamic weights across all windows; then sparsify",
+  "graph_microbatch": 2
+}

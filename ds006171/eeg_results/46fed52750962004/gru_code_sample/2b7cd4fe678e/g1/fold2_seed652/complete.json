@@ -1,0 +1,1 @@
+{"run": "2b7cd4fe678e", "model": "g1", "fold": 2, "seed": 652, "best_epoch": 6, "best_val_auroc": 0.743442563558766}

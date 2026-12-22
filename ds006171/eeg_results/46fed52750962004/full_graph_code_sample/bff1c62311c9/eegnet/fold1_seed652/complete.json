@@ -1,0 +1,1 @@
+{"run": "bff1c62311c9", "model": "eegnet", "fold": 1, "seed": 652, "best_epoch": 14, "best_val_auroc": 0.792965231090293, "execution_microbatch": 8, "execution_version": "fast05_v1"}

@@ -1,0 +1,1 @@
+{"run": "09_g2_controls", "model": "rewired_702", "fold": 0, "seed": 652, "best_epoch": 25, "best_val_auroc": 0.6731192290666589}

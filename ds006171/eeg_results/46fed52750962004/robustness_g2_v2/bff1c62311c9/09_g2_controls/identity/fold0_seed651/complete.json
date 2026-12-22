@@ -1,0 +1,1 @@
+{"run": "09_g2_controls", "model": "identity", "fold": 0, "seed": 651, "best_epoch": 14, "best_val_auroc": 0.6847022304812111}

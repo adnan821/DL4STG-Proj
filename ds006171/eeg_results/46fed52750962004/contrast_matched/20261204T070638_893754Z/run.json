@@ -1,0 +1,227 @@
+{
+  "cache_id": "46fed52750962004",
+  "predictions": "/home/adnan/Documents/DLSTG/proj/ds006171/eeg_results/46fed52750962004/full_graph_code_sample/bff1c62311c9/all_oof_predictions.csv",
+  "predictions_sha256": "4014ce14c7934d46d669b0761aa88d355a7c1d77d2b23b8f3bf74c4f75fde7f6",
+  "linear_run": "/home/adnan/Documents/DLSTG/proj/ds006171/eeg_results/46fed52750962004/linear/20261202T071616_582263Z",
+  "primary_caliper": 0.1,
+  "calipers": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "models": [
+    "nograph",
+    "g1",
+    "g2",
+    "g3",
+    "g4",
+    "eegnet"
+  ],
+  "seeds": [
+    651,
+    652
+  ],
+  "primary_pairs": 3987,
+  "folds": [
+    {
+      "train": [
+        "sub-01",
+        "sub-02",
+        "sub-03",
+        "sub-06",
+        "sub-07",
+        "sub-08",
+        "sub-09",
+        "sub-10",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-27",
+        "sub-28",
+        "sub-31",
+        "sub-34"
+      ],
+      "val": [
+        "sub-04",
+        "sub-18",
+        "sub-30",
+        "sub-36"
+      ],
+      "test": [
+        "sub-05",
+        "sub-11",
+        "sub-12",
+        "sub-19",
+        "sub-26",
+        "sub-32"
+      ]
+    },
+    {
+      "train": [
+        "sub-03",
+        "sub-05",
+        "sub-07",
+        "sub-08",
+        "sub-09",
+        "sub-11",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-18",
+        "sub-19",
+        "sub-21",
+        "sub-22",
+        "sub-23",
+        "sub-24",
+        "sub-26",
+        "sub-27",
+        "sub-28",
+        "sub-30",
+        "sub-32",
+        "sub-34"
+      ],
+      "val": [
+        "sub-10",
+        "sub-12",
+        "sub-20",
+        "sub-31"
+      ],
+      "test": [
+        "sub-01",
+        "sub-02",
+        "sub-04",
+        "sub-06",
+        "sub-13",
+        "sub-17",
+        "sub-36"
+      ]
+    },
+    {
+      "train": [
+        "sub-02",
+        "sub-03",
+        "sub-04",
+        "sub-05",
+        "sub-06",
+        "sub-07",
+        "sub-09",
+        "sub-10",
+        "sub-11",
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-16",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-20",
+        "sub-22",
+        "sub-30",
+        "sub-32",
+        "sub-34",
+        "sub-36"
+      ],
+      "val": [
+        "sub-01",
+        "sub-21",
+        "sub-23",
+        "sub-26"
+      ],
+      "test": [
+        "sub-08",
+        "sub-15",
+        "sub-24",
+        "sub-27",
+        "sub-28",
+        "sub-31"
+      ]
+    },
+    {
+      "train": [
+        "sub-01",
+        "sub-02",
+        "sub-04",
+        "sub-05",
+        "sub-06",
+        "sub-08",
+        "sub-09",
+        "sub-10",
+        "sub-11",
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-17",
+        "sub-18",
+        "sub-19",
+        "sub-23",
+        "sub-24",
+        "sub-27",
+        "sub-28",
+        "sub-31",
+        "sub-32"
+      ],
+      "val": [
+        "sub-21",
+        "sub-26",
+        "sub-34",
+        "sub-36"
+      ],
+      "test": [
+        "sub-03",
+        "sub-07",
+        "sub-16",
+        "sub-20",
+        "sub-22",
+        "sub-30"
+      ]
+    },
+    {
+      "train": [
+        "sub-01",
+        "sub-02",
+        "sub-04",
+        "sub-05",
+        "sub-06",
+        "sub-07",
+        "sub-08",
+        "sub-11",
+        "sub-12",
+        "sub-13",
+        "sub-15",
+        "sub-16",
+        "sub-17",
+        "sub-19",
+        "sub-20",
+        "sub-22",
+        "sub-24",
+        "sub-26",
+        "sub-30",
+        "sub-31",
+        "sub-36"
+      ],
+      "val": [
+        "sub-03",
+        "sub-27",
+        "sub-28",
+        "sub-32"
+      ],
+      "test": [
+        "sub-09",
+        "sub-10",
+        "sub-14",
+        "sub-18",
+        "sub-21",
+        "sub-23",
+        "sub-34"
+      ]
+    }
+  ]
+}

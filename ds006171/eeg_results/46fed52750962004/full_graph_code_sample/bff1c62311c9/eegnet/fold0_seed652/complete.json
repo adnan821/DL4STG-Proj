@@ -1,0 +1,1 @@
+{"run": "bff1c62311c9", "model": "eegnet", "fold": 0, "seed": 652, "best_epoch": 14, "best_val_auroc": 0.756750748593422}

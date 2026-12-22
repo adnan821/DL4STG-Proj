@@ -1,0 +1,1 @@
+{"run": "2b7cd4fe678e", "model": "nograph", "fold": 1, "seed": 651, "best_epoch": 8, "best_val_auroc": 0.7222102048631301}
