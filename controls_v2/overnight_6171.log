@@ -1,0 +1,11 @@
+GPU: NVIDIA GeForce RTX 3060 | Saved folds: 5 | Reference run: ds006171/eeg_results/46fed52750962004/full_graph_code_sample/bff1c62311c9
+Queue: 08_participant_spread 09_g2_controls 10_label_shuffle 11_eog_only 12_temporal_shuffle 13_third_seed 14_channel_readout
+2026-12-21 17:11:08 START 08_participant_spread | /home/adnan/Documents/DLSTG/proj/controls_v2/batch_runs/ds006171/08_participant_spread/run.log
+2026-12-21 17:12:21 DONE 08_participant_spread
+2026-12-21 17:12:21 START 09_g2_controls | /home/adnan/Documents/DLSTG/proj/controls_v2/batch_runs/ds006171/09_g2_controls/run.log
+2026-12-22 12:35:37 DONE 09_g2_controls
+2026-12-22 12:35:37 START 10_label_shuffle | /home/adnan/Documents/DLSTG/proj/controls_v2/batch_runs/ds006171/10_label_shuffle/run.log
+2026-12-22 17:10:22 DONE 10_label_shuffle
+2026-12-22 17:10:22 START 11_eog_only | /home/adnan/Documents/DLSTG/proj/controls_v2/batch_runs/ds006171/11_eog_only/run.log
+2026-12-22 17:12:39 DONE 11_eog_only
+2026-12-22 17:12:39 START 12_temporal_shuffle | /home/adnan/Documents/DLSTG/proj/controls_v2/batch_runs/ds006171/12_temporal_shuffle/run.log

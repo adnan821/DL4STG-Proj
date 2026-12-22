@@ -1,0 +1,83 @@
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+ds006171 10456 trials; 32 participants; /home/adnan/Documents/DLSTG/proj/ds006171/eeg_results/46fed52750962004/robustness_g2_v2/bff1c62311c9
+Primary features: (10456, 33, 128, 5)
+Identical coordinates across included participants: True
+g3_timeperm fold 0 seed 651 epoch 1: validation AUROC 0.5817
+g3_timeperm fold 0 seed 651 epoch 5: validation AUROC 0.6350
+g3_timeperm fold 0 seed 651 epoch 10: validation AUROC 0.6601
+g3_timeperm fold 0 seed 651 epoch 15: validation AUROC 0.6550
+g3_timeperm fold 0 seed 651 epoch 20: validation AUROC 0.6653
+Completed g3_timeperm fold 0 seed 651, best epoch 12
+complete g3_timeperm 0 651
+/tmp/ipykernel_2453529/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+g3_timeperm fold 0 seed 652 epoch 1: validation AUROC 0.5930
+g3_timeperm fold 0 seed 652 epoch 5: validation AUROC 0.6616
+g3_timeperm fold 0 seed 652 epoch 10: validation AUROC 0.6808
+g3_timeperm fold 0 seed 652 epoch 15: validation AUROC 0.6665
+g3_timeperm fold 0 seed 652 epoch 20: validation AUROC 0.6532
+Completed g3_timeperm fold 0 seed 652, best epoch 10
+complete g3_timeperm 0 652
+/tmp/ipykernel_2453529/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+g3_timeperm fold 1 seed 651 epoch 1: validation AUROC 0.5903
+g3_timeperm fold 1 seed 651 epoch 5: validation AUROC 0.7030
+g3_timeperm fold 1 seed 651 epoch 10: validation AUROC 0.7164
+g3_timeperm fold 1 seed 651 epoch 15: validation AUROC 0.7137
+g3_timeperm fold 1 seed 651 epoch 20: validation AUROC 0.6896
+Completed g3_timeperm fold 1 seed 651, best epoch 13
+complete g3_timeperm 1 651
+/tmp/ipykernel_2453529/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+g3_timeperm fold 1 seed 652 epoch 1: validation AUROC 0.6035
+g3_timeperm fold 1 seed 652 epoch 5: validation AUROC 0.6835
+g3_timeperm fold 1 seed 652 epoch 10: validation AUROC 0.7051
+g3_timeperm fold 1 seed 652 epoch 15: validation AUROC 0.7128
+g3_timeperm fold 1 seed 652 epoch 20: validation AUROC 0.6988
+Completed g3_timeperm fold 1 seed 652, best epoch 12
+complete g3_timeperm 1 652
+/tmp/ipykernel_2453529/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+g3_timeperm fold 2 seed 651 epoch 1: validation AUROC 0.6485
+g3_timeperm fold 2 seed 651 epoch 5: validation AUROC 0.7163
+g3_timeperm fold 2 seed 651 epoch 10: validation AUROC 0.7348
+g3_timeperm fold 2 seed 651 epoch 15: validation AUROC 0.6887
+Completed g3_timeperm fold 2 seed 651, best epoch 7
+complete g3_timeperm 2 651
+/tmp/ipykernel_2453529/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+g3_timeperm fold 2 seed 652 epoch 1: validation AUROC 0.6388
+g3_timeperm fold 2 seed 652 epoch 5: validation AUROC 0.7389
+g3_timeperm fold 2 seed 652 epoch 10: validation AUROC 0.7382
+g3_timeperm fold 2 seed 652 epoch 15: validation AUROC 0.7351
+Completed g3_timeperm fold 2 seed 652, best epoch 6
+complete g3_timeperm 2 652
+/tmp/ipykernel_2453529/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+g3_timeperm fold 3 seed 651 epoch 1: validation AUROC 0.5714
+g3_timeperm fold 3 seed 651 epoch 5: validation AUROC 0.6465
+g3_timeperm fold 3 seed 651 epoch 10: validation AUROC 0.6597
+g3_timeperm fold 3 seed 651 epoch 15: validation AUROC 0.6333
+g3_timeperm fold 3 seed 651 epoch 20: validation AUROC 0.6481
+Completed g3_timeperm fold 3 seed 651, best epoch 10
+complete g3_timeperm 3 651
+/tmp/ipykernel_2453529/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+g3_timeperm fold 3 seed 652 epoch 1: validation AUROC 0.5791
+g3_timeperm fold 3 seed 652 epoch 5: validation AUROC 0.6699
+g3_timeperm fold 3 seed 652 epoch 10: validation AUROC 0.6675
+g3_timeperm fold 3 seed 652 epoch 15: validation AUROC 0.6525
+Completed g3_timeperm fold 3 seed 652, best epoch 6
+complete g3_timeperm 3 652
+/tmp/ipykernel_2453529/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+g3_timeperm fold 4 seed 651 epoch 1: validation AUROC 0.6841
+g3_timeperm fold 4 seed 651 epoch 5: validation AUROC 0.7462
+g3_timeperm fold 4 seed 651 epoch 10: validation AUROC 0.7450
+g3_timeperm fold 4 seed 651 epoch 15: validation AUROC 0.7303
+g3_timeperm fold 4 seed 651 epoch 20: validation AUROC 0.6979
+Completed g3_timeperm fold 4 seed 651, best epoch 12
+complete g3_timeperm 4 651
+/tmp/ipykernel_2453529/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+g3_timeperm fold 4 seed 652 epoch 1: validation AUROC 0.6964

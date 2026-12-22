@@ -1,0 +1,312 @@
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+ds005273 9816 trials; 27 participants; /home/adnan/Documents/DLSTG/proj/ds005273/eeg_results/a3cf5c88649f368a/robustness_g2_v2/trainnorm_epochs60_patience10_batch8
+nograph fold0 seed653 best epoch 3 validation 0.683 test mean subject AUROC 0.741
+complete nograph 0 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g1 fold0 seed653 best epoch 14 validation 0.686 test mean subject AUROC 0.749
+complete g1 0 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g2 fold0 seed653 best epoch 6 validation 0.688 test mean subject AUROC 0.739
+complete g2 0 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g3 fold0 seed653 best epoch 6 validation 0.703 test mean subject AUROC 0.745
+complete g3 0 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g4 fold0 seed653 best epoch 8 validation 0.678 test mean subject AUROC 0.75
+complete g4 0 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+[W1221 02:32:21.093646103 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W1221 02:32:21.237922075 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W1221 02:32:21.093646103 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W1221 02:32:21.237922075 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+eegnet fold0 seed653 best epoch 11 validation 0.757 test mean subject AUROC 0.789
+complete eegnet 0 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+nograph fold1 seed653 best epoch 3 validation 0.737 test mean subject AUROC 0.719
+complete nograph 1 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g1 fold1 seed653 best epoch 14 validation 0.744 test mean subject AUROC 0.668
+complete g1 1 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g2 fold1 seed653 best epoch 8 validation 0.753 test mean subject AUROC 0.689
+complete g2 1 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g3 fold1 seed653 best epoch 9 validation 0.747 test mean subject AUROC 0.674
+complete g3 1 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g4 fold1 seed653 best epoch 11 validation 0.722 test mean subject AUROC 0.66
+complete g4 1 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+[W1221 03:09:04.258066894 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W1221 03:09:04.259597844 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W1221 03:09:04.258066894 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W1221 03:09:04.259597844 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+eegnet fold1 seed653 best epoch 19 validation 0.802 test mean subject AUROC 0.748
+complete eegnet 1 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+nograph fold2 seed653 best epoch 1 validation 0.752 test mean subject AUROC 0.685
+complete nograph 2 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g1 fold2 seed653 best epoch 11 validation 0.749 test mean subject AUROC 0.71
+complete g1 2 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g2 fold2 seed653 best epoch 9 validation 0.747 test mean subject AUROC 0.705
+complete g2 2 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g3 fold2 seed653 best epoch 10 validation 0.741 test mean subject AUROC 0.691
+complete g3 2 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g4 fold2 seed653 best epoch 11 validation 0.732 test mean subject AUROC 0.701
+complete g4 2 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+[W1221 03:47:03.651834503 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W1221 03:47:03.653465393 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W1221 03:47:03.651834503 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W1221 03:47:03.653465393 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+eegnet fold2 seed653 best epoch 3 validation 0.789 test mean subject AUROC 0.746
+complete eegnet 2 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+nograph fold3 seed653 best epoch 3 validation 0.721 test mean subject AUROC 0.746
+complete nograph 3 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g1 fold3 seed653 best epoch 9 validation 0.738 test mean subject AUROC 0.736
+complete g1 3 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g2 fold3 seed653 best epoch 10 validation 0.728 test mean subject AUROC 0.749
+complete g2 3 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g3 fold3 seed653 best epoch 3 validation 0.723 test mean subject AUROC 0.727
+complete g3 3 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g4 fold3 seed653 best epoch 5 validation 0.726 test mean subject AUROC 0.728
+complete g4 3 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+[W1221 04:17:28.109206975 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W1221 04:17:28.110799005 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W1221 04:17:28.109206975 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W1221 04:17:28.110799005 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+eegnet fold3 seed653 best epoch 4 validation 0.767 test mean subject AUROC 0.767
+complete eegnet 3 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+nograph fold4 seed653 best epoch 5 validation 0.766 test mean subject AUROC 0.731
+complete nograph 4 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g1 fold4 seed653 best epoch 9 validation 0.76 test mean subject AUROC 0.725
+complete g1 4 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g2 fold4 seed653 best epoch 9 validation 0.769 test mean subject AUROC 0.722
+complete g2 4 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g3 fold4 seed653 best epoch 9 validation 0.765 test mean subject AUROC 0.719
+complete g3 4 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g4 fold4 seed653 best epoch 9 validation 0.752 test mean subject AUROC 0.704
+complete g4 4 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+[W1221 04:50:14.914130943 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W1221 04:50:14.915921839 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W1221 04:50:14.914130943 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+[W1221 04:50:14.915921839 NNPACK.cpp:56] Could not initialize NNPACK! Reason: Unsupported hardware.
+eegnet fold4 seed653 best epoch 14 validation 0.814 test mean subject AUROC 0.776
+complete eegnet 4 653
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1430074/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()

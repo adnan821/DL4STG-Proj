@@ -1,0 +1,34 @@
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+ds006171 10456 trials; 32 participants; /home/adnan/Documents/DLSTG/proj/ds006171/eeg_results/46fed52750962004/robustness_g2_v2/bff1c62311c9
+sub-01 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-02 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-03 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-04 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-05 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-06 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-07 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-08 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-09 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-10 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-11 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-12 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-13 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-14 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-15 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-16 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-17 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-18 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-19 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-20 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-21 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-22 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-23 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-24 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-26 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-27 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-28 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-30 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-31 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-32 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-34 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}
+sub-36 {'HEOG1': 'EXG3', 'HEOG2': 'EXG4', 'VEOG1': 'EXG1', 'VEOG2': 'EXG2'}

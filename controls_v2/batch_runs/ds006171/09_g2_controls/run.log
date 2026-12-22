@@ -1,0 +1,370 @@
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+ds006171 10456 trials; 32 participants; /home/adnan/Documents/DLSTG/proj/ds006171/eeg_results/46fed52750962004/robustness_g2_v2/bff1c62311c9
+Primary features: (10456, 33, 128, 5)
+Identical coordinates across included participants: True
+identity fold 0 seed 651 epoch 1: validation AUROC 0.5813
+identity fold 0 seed 651 epoch 5: validation AUROC 0.6310
+identity fold 0 seed 651 epoch 10: validation AUROC 0.6638
+identity fold 0 seed 651 epoch 15: validation AUROC 0.6613
+identity fold 0 seed 651 epoch 20: validation AUROC 0.6748
+Completed identity fold 0 seed 651, best epoch 14
+complete identity 0 651
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+identity fold 0 seed 652 epoch 1: validation AUROC 0.5842
+identity fold 0 seed 652 epoch 5: validation AUROC 0.6876
+identity fold 0 seed 652 epoch 10: validation AUROC 0.6707
+identity fold 0 seed 652 epoch 15: validation AUROC 0.6661
+Completed identity fold 0 seed 652, best epoch 5
+complete identity 0 652
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_701 fold 0 seed 651 epoch 1: validation AUROC 0.5892
+rewired_701 fold 0 seed 651 epoch 5: validation AUROC 0.6221
+rewired_701 fold 0 seed 651 epoch 10: validation AUROC 0.6583
+rewired_701 fold 0 seed 651 epoch 15: validation AUROC 0.6481
+rewired_701 fold 0 seed 651 epoch 20: validation AUROC 0.6527
+rewired_701 fold 0 seed 651 epoch 25: validation AUROC 0.6369
+rewired_701 fold 0 seed 651 epoch 30: validation AUROC 0.6414
+rewired_701 fold 0 seed 651 epoch 35: validation AUROC 0.6405
+Completed rewired_701 fold 0 seed 651, best epoch 27
+complete rewired_701 0 651
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_701 fold 0 seed 652 epoch 1: validation AUROC 0.5876
+rewired_701 fold 0 seed 652 epoch 5: validation AUROC 0.6539
+rewired_701 fold 0 seed 652 epoch 10: validation AUROC 0.6558
+rewired_701 fold 0 seed 652 epoch 15: validation AUROC 0.6691
+rewired_701 fold 0 seed 652 epoch 20: validation AUROC 0.6778
+Completed rewired_701 fold 0 seed 652, best epoch 13
+complete rewired_701 0 652
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_702 fold 0 seed 651 epoch 1: validation AUROC 0.5914
+rewired_702 fold 0 seed 651 epoch 5: validation AUROC 0.6285
+rewired_702 fold 0 seed 651 epoch 10: validation AUROC 0.6467
+rewired_702 fold 0 seed 651 epoch 15: validation AUROC 0.6465
+Completed rewired_702 fold 0 seed 651, best epoch 9
+complete rewired_702 0 651
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_702 fold 0 seed 652 epoch 1: validation AUROC 0.5869
+rewired_702 fold 0 seed 652 epoch 5: validation AUROC 0.6518
+rewired_702 fold 0 seed 652 epoch 10: validation AUROC 0.6553
+rewired_702 fold 0 seed 652 epoch 15: validation AUROC 0.6555
+rewired_702 fold 0 seed 652 epoch 20: validation AUROC 0.6691
+rewired_702 fold 0 seed 652 epoch 25: validation AUROC 0.6731
+rewired_702 fold 0 seed 652 epoch 30: validation AUROC 0.6391
+rewired_702 fold 0 seed 652 epoch 35: validation AUROC 0.6442
+Completed rewired_702 fold 0 seed 652, best epoch 25
+complete rewired_702 0 652
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_703 fold 0 seed 651 epoch 1: validation AUROC 0.5873
+rewired_703 fold 0 seed 651 epoch 5: validation AUROC 0.6320
+rewired_703 fold 0 seed 651 epoch 10: validation AUROC 0.6615
+rewired_703 fold 0 seed 651 epoch 15: validation AUROC 0.6453
+rewired_703 fold 0 seed 651 epoch 20: validation AUROC 0.6458
+rewired_703 fold 0 seed 651 epoch 25: validation AUROC 0.6585
+Completed rewired_703 fold 0 seed 651, best epoch 17
+complete rewired_703 0 651
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_703 fold 0 seed 652 epoch 1: validation AUROC 0.5886
+rewired_703 fold 0 seed 652 epoch 5: validation AUROC 0.6682
+rewired_703 fold 0 seed 652 epoch 10: validation AUROC 0.6768
+rewired_703 fold 0 seed 652 epoch 15: validation AUROC 0.6794
+Completed rewired_703 fold 0 seed 652, best epoch 7
+complete rewired_703 0 652
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+identity fold 1 seed 651 epoch 1: validation AUROC 0.5686
+identity fold 1 seed 651 epoch 5: validation AUROC 0.6642
+identity fold 1 seed 651 epoch 10: validation AUROC 0.7167
+identity fold 1 seed 651 epoch 15: validation AUROC 0.7196
+identity fold 1 seed 651 epoch 20: validation AUROC 0.6943
+identity fold 1 seed 651 epoch 25: validation AUROC 0.6776
+Completed identity fold 1 seed 651, best epoch 16
+complete identity 1 651
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+identity fold 1 seed 652 epoch 1: validation AUROC 0.5942
+identity fold 1 seed 652 epoch 5: validation AUROC 0.6720
+identity fold 1 seed 652 epoch 10: validation AUROC 0.6921
+identity fold 1 seed 652 epoch 15: validation AUROC 0.6934
+identity fold 1 seed 652 epoch 20: validation AUROC 0.6871
+identity fold 1 seed 652 epoch 25: validation AUROC 0.6850
+Completed identity fold 1 seed 652, best epoch 19
+complete identity 1 652
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_701 fold 1 seed 651 epoch 1: validation AUROC 0.5882
+rewired_701 fold 1 seed 651 epoch 5: validation AUROC 0.6717
+rewired_701 fold 1 seed 651 epoch 10: validation AUROC 0.7108
+rewired_701 fold 1 seed 651 epoch 15: validation AUROC 0.7037
+rewired_701 fold 1 seed 651 epoch 20: validation AUROC 0.6955
+Completed rewired_701 fold 1 seed 651, best epoch 13
+complete rewired_701 1 651
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_701 fold 1 seed 652 epoch 1: validation AUROC 0.6005
+rewired_701 fold 1 seed 652 epoch 5: validation AUROC 0.6822
+rewired_701 fold 1 seed 652 epoch 10: validation AUROC 0.6975
+rewired_701 fold 1 seed 652 epoch 15: validation AUROC 0.6933
+rewired_701 fold 1 seed 652 epoch 20: validation AUROC 0.6975
+Completed rewired_701 fold 1 seed 652, best epoch 12
+complete rewired_701 1 652
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_702 fold 1 seed 651 epoch 1: validation AUROC 0.5872
+rewired_702 fold 1 seed 651 epoch 5: validation AUROC 0.6681
+rewired_702 fold 1 seed 651 epoch 10: validation AUROC 0.7016
+rewired_702 fold 1 seed 651 epoch 15: validation AUROC 0.6903
+rewired_702 fold 1 seed 651 epoch 20: validation AUROC 0.6895
+rewired_702 fold 1 seed 651 epoch 25: validation AUROC 0.6860
+Completed rewired_702 fold 1 seed 651, best epoch 16
+complete rewired_702 1 651
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_702 fold 1 seed 652 epoch 1: validation AUROC 0.6035
+rewired_702 fold 1 seed 652 epoch 5: validation AUROC 0.6876
+rewired_702 fold 1 seed 652 epoch 10: validation AUROC 0.7034
+rewired_702 fold 1 seed 652 epoch 15: validation AUROC 0.7072
+rewired_702 fold 1 seed 652 epoch 20: validation AUROC 0.7020
+Completed rewired_702 fold 1 seed 652, best epoch 12
+complete rewired_702 1 652
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_703 fold 1 seed 651 epoch 1: validation AUROC 0.5866
+rewired_703 fold 1 seed 651 epoch 5: validation AUROC 0.6639
+rewired_703 fold 1 seed 651 epoch 10: validation AUROC 0.7070
+rewired_703 fold 1 seed 651 epoch 15: validation AUROC 0.6950
+rewired_703 fold 1 seed 651 epoch 20: validation AUROC 0.6821
+Completed rewired_703 fold 1 seed 651, best epoch 10
+complete rewired_703 1 651
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_703 fold 1 seed 652 epoch 1: validation AUROC 0.6009
+rewired_703 fold 1 seed 652 epoch 5: validation AUROC 0.6863
+rewired_703 fold 1 seed 652 epoch 10: validation AUROC 0.6957
+rewired_703 fold 1 seed 652 epoch 15: validation AUROC 0.7006
+rewired_703 fold 1 seed 652 epoch 20: validation AUROC 0.6842
+Completed rewired_703 fold 1 seed 652, best epoch 12
+complete rewired_703 1 652
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+identity fold 2 seed 651 epoch 1: validation AUROC 0.6459
+identity fold 2 seed 651 epoch 5: validation AUROC 0.7337
+identity fold 2 seed 651 epoch 10: validation AUROC 0.7235
+identity fold 2 seed 651 epoch 15: validation AUROC 0.7119
+Completed identity fold 2 seed 651, best epoch 7
+complete identity 2 651
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+identity fold 2 seed 652 epoch 1: validation AUROC 0.6439
+identity fold 2 seed 652 epoch 5: validation AUROC 0.7301
+identity fold 2 seed 652 epoch 10: validation AUROC 0.7270
+identity fold 2 seed 652 epoch 15: validation AUROC 0.7261
+identity fold 2 seed 652 epoch 20: validation AUROC 0.7134
+Completed identity fold 2 seed 652, best epoch 13
+complete identity 2 652
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_701 fold 2 seed 651 epoch 1: validation AUROC 0.6428
+rewired_701 fold 2 seed 651 epoch 5: validation AUROC 0.7118
+rewired_701 fold 2 seed 651 epoch 10: validation AUROC 0.7130
+rewired_701 fold 2 seed 651 epoch 15: validation AUROC 0.6918
+Completed rewired_701 fold 2 seed 651, best epoch 7
+complete rewired_701 2 651
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_701 fold 2 seed 652 epoch 1: validation AUROC 0.6284
+rewired_701 fold 2 seed 652 epoch 5: validation AUROC 0.7419
+rewired_701 fold 2 seed 652 epoch 10: validation AUROC 0.7280
+rewired_701 fold 2 seed 652 epoch 15: validation AUROC 0.7163
+Completed rewired_701 fold 2 seed 652, best epoch 5
+complete rewired_701 2 652
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_702 fold 2 seed 651 epoch 1: validation AUROC 0.6449
+rewired_702 fold 2 seed 651 epoch 5: validation AUROC 0.7162
+rewired_702 fold 2 seed 651 epoch 10: validation AUROC 0.7158
+rewired_702 fold 2 seed 651 epoch 15: validation AUROC 0.6917
+Completed rewired_702 fold 2 seed 651, best epoch 7
+complete rewired_702 2 651
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_702 fold 2 seed 652 epoch 1: validation AUROC 0.6303
+rewired_702 fold 2 seed 652 epoch 5: validation AUROC 0.7400
+rewired_702 fold 2 seed 652 epoch 10: validation AUROC 0.7279
+rewired_702 fold 2 seed 652 epoch 15: validation AUROC 0.7067
+Completed rewired_702 fold 2 seed 652, best epoch 6
+complete rewired_702 2 652
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_703 fold 2 seed 651 epoch 1: validation AUROC 0.6472
+rewired_703 fold 2 seed 651 epoch 5: validation AUROC 0.7242
+rewired_703 fold 2 seed 651 epoch 10: validation AUROC 0.7188
+rewired_703 fold 2 seed 651 epoch 15: validation AUROC 0.6955
+Completed rewired_703 fold 2 seed 651, best epoch 6
+complete rewired_703 2 651
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_703 fold 2 seed 652 epoch 1: validation AUROC 0.6310
+rewired_703 fold 2 seed 652 epoch 5: validation AUROC 0.7318
+rewired_703 fold 2 seed 652 epoch 10: validation AUROC 0.7362
+Completed rewired_703 fold 2 seed 652, best epoch 3
+complete rewired_703 2 652
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+identity fold 3 seed 651 epoch 1: validation AUROC 0.5711
+identity fold 3 seed 651 epoch 5: validation AUROC 0.6433
+identity fold 3 seed 651 epoch 10: validation AUROC 0.6555
+identity fold 3 seed 651 epoch 15: validation AUROC 0.6521
+identity fold 3 seed 651 epoch 20: validation AUROC 0.6326
+Completed identity fold 3 seed 651, best epoch 11
+complete identity 3 651
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+identity fold 3 seed 652 epoch 1: validation AUROC 0.5659
+identity fold 3 seed 652 epoch 5: validation AUROC 0.6574
+identity fold 3 seed 652 epoch 10: validation AUROC 0.6718
+identity fold 3 seed 652 epoch 15: validation AUROC 0.6596
+Completed identity fold 3 seed 652, best epoch 8
+complete identity 3 652
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_701 fold 3 seed 651 epoch 1: validation AUROC 0.5626
+rewired_701 fold 3 seed 651 epoch 5: validation AUROC 0.6449
+rewired_701 fold 3 seed 651 epoch 10: validation AUROC 0.6649
+rewired_701 fold 3 seed 651 epoch 15: validation AUROC 0.6481
+rewired_701 fold 3 seed 651 epoch 20: validation AUROC 0.6566
+Completed rewired_701 fold 3 seed 651, best epoch 10
+complete rewired_701 3 651
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_701 fold 3 seed 652 epoch 1: validation AUROC 0.5750
+rewired_701 fold 3 seed 652 epoch 5: validation AUROC 0.6740
+rewired_701 fold 3 seed 652 epoch 10: validation AUROC 0.6915
+rewired_701 fold 3 seed 652 epoch 15: validation AUROC 0.6706
+rewired_701 fold 3 seed 652 epoch 20: validation AUROC 0.6668
+Completed rewired_701 fold 3 seed 652, best epoch 10
+complete rewired_701 3 652
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_702 fold 3 seed 651 epoch 1: validation AUROC 0.5627
+rewired_702 fold 3 seed 651 epoch 5: validation AUROC 0.6448
+rewired_702 fold 3 seed 651 epoch 10: validation AUROC 0.6517
+rewired_702 fold 3 seed 651 epoch 15: validation AUROC 0.6495
+Completed rewired_702 fold 3 seed 651, best epoch 6
+complete rewired_702 3 651
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_702 fold 3 seed 652 epoch 1: validation AUROC 0.5752
+rewired_702 fold 3 seed 652 epoch 5: validation AUROC 0.6720
+rewired_702 fold 3 seed 652 epoch 10: validation AUROC 0.6859
+rewired_702 fold 3 seed 652 epoch 15: validation AUROC 0.6566
+rewired_702 fold 3 seed 652 epoch 20: validation AUROC 0.6534
+Completed rewired_702 fold 3 seed 652, best epoch 10
+complete rewired_702 3 652
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_703 fold 3 seed 651 epoch 1: validation AUROC 0.5651
+rewired_703 fold 3 seed 651 epoch 5: validation AUROC 0.6404
+rewired_703 fold 3 seed 651 epoch 10: validation AUROC 0.6534
+rewired_703 fold 3 seed 651 epoch 15: validation AUROC 0.6414
+Completed rewired_703 fold 3 seed 651, best epoch 8
+complete rewired_703 3 651
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_703 fold 3 seed 652 epoch 1: validation AUROC 0.5770
+rewired_703 fold 3 seed 652 epoch 5: validation AUROC 0.6633
+rewired_703 fold 3 seed 652 epoch 10: validation AUROC 0.6803
+rewired_703 fold 3 seed 652 epoch 15: validation AUROC 0.6703
+rewired_703 fold 3 seed 652 epoch 20: validation AUROC 0.6712
+Completed rewired_703 fold 3 seed 652, best epoch 10
+complete rewired_703 3 652
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+identity fold 4 seed 651 epoch 1: validation AUROC 0.6848
+identity fold 4 seed 651 epoch 5: validation AUROC 0.7473
+identity fold 4 seed 651 epoch 10: validation AUROC 0.7404
+identity fold 4 seed 651 epoch 15: validation AUROC 0.7284
+Completed identity fold 4 seed 651, best epoch 6
+complete identity 4 651
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+identity fold 4 seed 652 epoch 1: validation AUROC 0.6918
+identity fold 4 seed 652 epoch 5: validation AUROC 0.7266
+identity fold 4 seed 652 epoch 10: validation AUROC 0.7273
+Completed identity fold 4 seed 652, best epoch 4
+complete identity 4 652
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_701 fold 4 seed 651 epoch 1: validation AUROC 0.6798
+rewired_701 fold 4 seed 651 epoch 5: validation AUROC 0.7278
+rewired_701 fold 4 seed 651 epoch 10: validation AUROC 0.7370
+rewired_701 fold 4 seed 651 epoch 15: validation AUROC 0.7270
+rewired_701 fold 4 seed 651 epoch 20: validation AUROC 0.7167
+Completed rewired_701 fold 4 seed 651, best epoch 12
+complete rewired_701 4 651
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_701 fold 4 seed 652 epoch 1: validation AUROC 0.6947
+rewired_701 fold 4 seed 652 epoch 5: validation AUROC 0.7224
+rewired_701 fold 4 seed 652 epoch 10: validation AUROC 0.7153
+Completed rewired_701 fold 4 seed 652, best epoch 3
+complete rewired_701 4 652
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_702 fold 4 seed 651 epoch 1: validation AUROC 0.6778
+rewired_702 fold 4 seed 651 epoch 5: validation AUROC 0.7420
+rewired_702 fold 4 seed 651 epoch 10: validation AUROC 0.7339
+rewired_702 fold 4 seed 651 epoch 15: validation AUROC 0.7251
+Completed rewired_702 fold 4 seed 651, best epoch 7
+complete rewired_702 4 651
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_702 fold 4 seed 652 epoch 1: validation AUROC 0.6907
+rewired_702 fold 4 seed 652 epoch 5: validation AUROC 0.7169
+rewired_702 fold 4 seed 652 epoch 10: validation AUROC 0.7168
+Completed rewired_702 fold 4 seed 652, best epoch 4
+complete rewired_702 4 652
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_703 fold 4 seed 651 epoch 1: validation AUROC 0.6858
+rewired_703 fold 4 seed 651 epoch 5: validation AUROC 0.7372
+rewired_703 fold 4 seed 651 epoch 10: validation AUROC 0.7440
+Completed rewired_703 fold 4 seed 651, best epoch 4
+complete rewired_703 4 651
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+rewired_703 fold 4 seed 652 epoch 1: validation AUROC 0.6952
+rewired_703 fold 4 seed 652 epoch 5: validation AUROC 0.7192
+rewired_703 fold 4 seed 652 epoch 10: validation AUROC 0.7064
+rewired_703 fold 4 seed 652 epoch 15: validation AUROC 0.7150
+rewired_703 fold 4 seed 652 epoch 20: validation AUROC 0.7204
+Completed rewired_703 fold 4 seed 652, best epoch 11
+complete rewired_703 4 652
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1841556/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()

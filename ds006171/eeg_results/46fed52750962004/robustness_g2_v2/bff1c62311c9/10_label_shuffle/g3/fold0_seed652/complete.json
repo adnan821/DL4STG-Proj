@@ -1,0 +1,1 @@
+{"run": "10_label_shuffle", "model": "g3", "fold": 0, "seed": 652, "best_epoch": 16, "best_val_auroc": 0.5027568293268956}

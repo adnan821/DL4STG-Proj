@@ -1,0 +1,10 @@
+GPU: NVIDIA GeForce RTX 3060
+2026-12-21 00:29:19 START 11_eog_only
+2026-12-21 00:34:18 DONE 11_eog_only
+2026-12-21 00:34:18 START 12_temporal_shuffle
+2026-12-21 02:02:12 DONE 12_temporal_shuffle
+2026-12-21 02:02:12 START 13_third_seed
+2026-12-21 04:52:51 DONE 13_third_seed
+2026-12-21 04:52:51 START 14_channel_readout
+2026-12-21 06:54:06 DONE 14_channel_readout
+All four notebooks completed successfully.

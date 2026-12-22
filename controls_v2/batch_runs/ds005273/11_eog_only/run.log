@@ -1,0 +1,29 @@
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+ds005273 9816 trials; 27 participants; /home/adnan/Documents/DLSTG/proj/ds005273/eeg_results/a3cf5c88649f368a/robustness_g2_v2/trainnorm_epochs60_patience10_batch8
+sub-10 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-11 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-12 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-13 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-14 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-15 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-16 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-18 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-20 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-21 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-22 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-23 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-24 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-25 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-28 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-29 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-30 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-31 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-32 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-33 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-34 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-35 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-36 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-38 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-39 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-40 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}
+sub-42 {'EOG1': 'EOG1', 'EOG2': 'EOG2'}

@@ -1,0 +1,1 @@
+{"run": "12_temporal_shuffle", "model": "g3_timeperm", "fold": 1, "seed": 651, "best_epoch": 13, "best_val_auroc": 0.724136351246101}

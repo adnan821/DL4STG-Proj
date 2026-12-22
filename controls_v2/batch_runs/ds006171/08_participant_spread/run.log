@@ -1,0 +1,122 @@
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+ds006171 10456 trials; 32 participants; /home/adnan/Documents/DLSTG/proj/ds006171/eeg_results/46fed52750962004/robustness_g2_v2/bff1c62311c9
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/tmp/ipykernel_1840961/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()

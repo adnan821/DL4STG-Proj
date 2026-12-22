@@ -1,0 +1,134 @@
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+ds005273 9816 trials; 27 participants; /home/adnan/Documents/DLSTG/proj/ds005273/eeg_results/a3cf5c88649f368a/robustness_g2_v2/trainnorm_epochs60_patience10_batch8
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+identity_channels fold0 seed651 best epoch 9 validation 0.68 test mean subject AUROC 0.723
+complete identity_channels 0 651
+/tmp/ipykernel_1508909/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+identity_channels fold0 seed652 best epoch 1 validation 0.692 test mean subject AUROC 0.734
+complete identity_channels 0 652
+/tmp/ipykernel_1508909/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g2_channels fold0 seed651 best epoch 12 validation 0.683 test mean subject AUROC 0.714
+complete g2_channels 0 651
+/tmp/ipykernel_1508909/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g2_channels fold0 seed652 best epoch 4 validation 0.714 test mean subject AUROC 0.754
+complete g2_channels 0 652
+/tmp/ipykernel_1508909/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+identity_channels fold1 seed651 best epoch 6 validation 0.757 test mean subject AUROC 0.697
+complete identity_channels 1 651
+/tmp/ipykernel_1508909/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+identity_channels fold1 seed652 best epoch 5 validation 0.75 test mean subject AUROC 0.69
+complete identity_channels 1 652
+/tmp/ipykernel_1508909/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g2_channels fold1 seed651 best epoch 11 validation 0.743 test mean subject AUROC 0.695
+complete g2_channels 1 651
+/tmp/ipykernel_1508909/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g2_channels fold1 seed652 best epoch 9 validation 0.753 test mean subject AUROC 0.716
+complete g2_channels 1 652
+/tmp/ipykernel_1508909/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+identity_channels fold2 seed651 best epoch 7 validation 0.748 test mean subject AUROC 0.706
+complete identity_channels 2 651
+/tmp/ipykernel_1508909/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+identity_channels fold2 seed652 best epoch 3 validation 0.763 test mean subject AUROC 0.733
+complete identity_channels 2 652
+/tmp/ipykernel_1508909/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g2_channels fold2 seed651 best epoch 2 validation 0.735 test mean subject AUROC 0.701
+complete g2_channels 2 651
+/tmp/ipykernel_1508909/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g2_channels fold2 seed652 best epoch 4 validation 0.766 test mean subject AUROC 0.719
+complete g2_channels 2 652
+/tmp/ipykernel_1508909/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+identity_channels fold3 seed651 best epoch 5 validation 0.726 test mean subject AUROC 0.749
+complete identity_channels 3 651
+/tmp/ipykernel_1508909/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+identity_channels fold3 seed652 best epoch 6 validation 0.751 test mean subject AUROC 0.742
+complete identity_channels 3 652
+/tmp/ipykernel_1508909/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g2_channels fold3 seed651 best epoch 5 validation 0.73 test mean subject AUROC 0.756
+complete g2_channels 3 651
+/tmp/ipykernel_1508909/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g2_channels fold3 seed652 best epoch 6 validation 0.744 test mean subject AUROC 0.739
+complete g2_channels 3 652
+/tmp/ipykernel_1508909/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+identity_channels fold4 seed651 best epoch 5 validation 0.768 test mean subject AUROC 0.719
+complete identity_channels 4 651
+/tmp/ipykernel_1508909/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+identity_channels fold4 seed652 best epoch 8 validation 0.78 test mean subject AUROC 0.733
+complete identity_channels 4 652
+/tmp/ipykernel_1508909/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g2_channels fold4 seed651 best epoch 8 validation 0.752 test mean subject AUROC 0.7
+complete g2_channels 4 651
+/tmp/ipykernel_1508909/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+g2_channels fold4 seed652 best epoch 6 validation 0.767 test mean subject AUROC 0.699
+complete g2_channels 4 652
+/tmp/ipykernel_1508909/4015499035.py:13: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+  actual=rows.set_index(cols,verify_integrity=True).sort_index()
+identity 163761
+g2 163761
+identity_channels 163410
+g2_channels 163410
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
+/home/adnan/Documents/DLSTG/proj/ds005273/notebooks/eeg_extra.py:171: FutureWarning: Montage name 'standard_1005' is deprecated and will be removed in MNE 1.14. Use 'colin27_1005' instead.
+  pos = mne.channels.make_standard_montage("standard_1005").get_positions()["ch_pos"]
