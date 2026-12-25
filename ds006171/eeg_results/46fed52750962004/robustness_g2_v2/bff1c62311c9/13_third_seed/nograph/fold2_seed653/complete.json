@@ -1,0 +1,1 @@
+{"run": "13_third_seed", "model": "nograph", "fold": 2, "seed": 653, "best_epoch": 3, "best_val_auroc": 0.7310061529724133}

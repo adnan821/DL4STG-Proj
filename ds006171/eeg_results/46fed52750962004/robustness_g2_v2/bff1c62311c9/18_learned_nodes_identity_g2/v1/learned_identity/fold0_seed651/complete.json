@@ -1,0 +1,1 @@
+{"run": "18_learned_nodes_identity_g2", "model": "learned_identity", "fold": 0, "seed": 651, "best_epoch": 8, "best_val_auroc": 0.7209090918102741}

@@ -1,0 +1,1 @@
+{"run": "14_channel_readout", "model": "identity_channels", "fold": 1, "seed": 652, "best_epoch": 6, "best_val_auroc": 0.7639590947197704}
