@@ -1,0 +1,2 @@
+contrast,participants,mean_delta,ci_low,ci_high,improved
+waveform GATv2 minus waveform fixed G2,27,-0.003780046572343987,-0.008365757855162543,0.0017710372566049485,6
