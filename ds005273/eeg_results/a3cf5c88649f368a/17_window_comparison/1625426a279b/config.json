@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "manifest_sha": "0abffbb08507ef71a27254a383808cf5d5506fa10e30eca175c6d9473ba4be75",
+  "width": 50,
+  "stride": 6,
+  "seeds": [
+    651,
+    652,
+    653
+  ],
+  "helpers": {
+    "eeg_data.py": "40d2f640679e4530dd4958279e7037635679f1fee80c8b0866df2788b6242418",
+    "eeg_extra.py": "e4d00096f12bb53319990903d7c49495a5a9bd6afe7481e992c3d1d082c9d8d2",
+    "eeg_train.py": "1c4bfe4755ac244e50804d4809b33cb1139cf54f0a4586775d2e099d282046f4"
+  },
+  "folds": [
+    {
+      "train": [
+        "sub-10",
+        "sub-11",
+        "sub-12",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-18",
+        "sub-22",
+        "sub-23",
+        "sub-25",
+        "sub-28",
+        "sub-29",
+        "sub-31",
+        "sub-32",
+        "sub-33",
+        "sub-38",
+        "sub-39"
+      ],
+      "val": [
+        "sub-13",
+        "sub-24",
+        "sub-34",
+        "sub-42"
+      ],
+      "test": [
+        "sub-20",
+        "sub-21",
+        "sub-30",
+        "sub-35",
+        "sub-36",
+        "sub-40"
+      ]
+    },
+    {
+      "train": [
+        "sub-10",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-21",
+        "sub-22",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32",
+        "sub-33",
+        "sub-34",
+        "sub-35",
+        "sub-36",
+        "sub-38",
+        "sub-39",
+        "sub-42"
+      ],
+      "val": [
+        "sub-11",
+        "sub-20",
+        "sub-24",
+        "sub-40"
+      ],
+      "test": [
+        "sub-12",
+        "sub-13",
+        "sub-18",
+        "sub-23",
+        "sub-25"
+      ]
+    },
+    {
+      "train": [
+        "sub-11",
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-16",
+        "sub-18",
+        "sub-20",
+        "sub-23",
+        "sub-24",
+        "sub-25",
+        "sub-28",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-36",
+        "sub-39",
+        "sub-42"
+      ],
+      "val": [
+        "sub-21",
+        "sub-33",
+        "sub-35",
+        "sub-40"
+      ],
+      "test": [
+        "sub-10",
+        "sub-22",
+        "sub-32",
+        "sub-34",
+        "sub-38"
+      ]
+    },
+    {
+      "train": [
+        "sub-10",
+        "sub-11",
+        "sub-12",
+        "sub-13",
+        "sub-14",
+        "sub-15",
+        "sub-18",
+        "sub-21",
+        "sub-22",
+        "sub-24",
+        "sub-25",
+        "sub-30",
+        "sub-32",
+        "sub-33",
+        "sub-34",
+        "sub-36",
+        "sub-38",
+        "sub-40"
+      ],
+      "val": [
+        "sub-20",
+        "sub-23",
+        "sub-35",
+        "sub-42"
+      ],
+      "test": [
+        "sub-16",
+        "sub-28",
+        "sub-29",
+        "sub-31",
+        "sub-39"
+      ]
+    },
+    {
+      "train": [
+        "sub-12",
+        "sub-13",
+        "sub-18",
+        "sub-20",
+        "sub-21",
+        "sub-22",
+        "sub-25",
+        "sub-29",
+        "sub-30",
+        "sub-31",
+        "sub-32",
+        "sub-34",
+        "sub-35",
+        "sub-36",
+        "sub-38",
+        "sub-39",
+        "sub-40"
+      ],
+      "val": [
+        "sub-10",
+        "sub-16",
+        "sub-23",
+        "sub-28"
+      ],
+      "test": [
+        "sub-11",
+        "sub-14",
+        "sub-15",
+        "sub-24",
+        "sub-33",
+        "sub-42"
+      ]
+    }
+  ],
+  "participants": [
+    "sub-10",
+    "sub-11",
+    "sub-12",
+    "sub-13",
+    "sub-14",
+    "sub-15",
+    "sub-16",
+    "sub-18",
+    "sub-20",
+    "sub-21",
+    "sub-22",
+    "sub-23",
+    "sub-24",
+    "sub-25",
+    "sub-28",
+    "sub-29",
+    "sub-30",
+    "sub-31",
+    "sub-32",
+    "sub-33",
+    "sub-34",
+    "sub-35",
+    "sub-36",
+    "sub-38",
+    "sub-39",
+    "sub-40",
+    "sub-42"
+  ]
+}
